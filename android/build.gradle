@@ -1,0 +1,33 @@
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies { classpath 'com.android.tools.build:gradle:8.5.2' }
+}
+apply plugin: 'com.android.application'
+repositories {
+    google()
+    mavenCentral()
+    maven { url "https://storage.googleapis.com/download.flutter.io" }
+}
+android {
+    namespace 'app.cadence.offline'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'app.cadence.offline'
+        minSdk 26
+        targetSdk 34
+        versionCode 13
+        versionName "13.0"
+    }
+    sourceSets.main {
+        assets.srcDirs = ['../build/assets']
+        jniLibs.srcDirs = ['../build/libs']
+    }
+    packagingOptions {
+        jniLibs { useLegacyPackaging = true; keepDebugSymbols += ['**/*.so'] }
+    }
+    lint { checkReleaseBuilds false }
+}
+def engine = providers.gradleProperty("engine").get()
+dependencies {
+    implementation "io.flutter:flutter_embedding_release:1.0.0-$engine"
+}

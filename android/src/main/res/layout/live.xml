@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:id="@+id/surface" android:layout_width="match_parent" android:layout_height="46dp"
+ android:background="@drawable/glass_live" android:orientation="horizontal"
+ android:paddingHorizontal="6dp" android:paddingVertical="3dp" android:gravity="center">
+ <TextView android:id="@+id/mode" android:layout_width="0dp" android:layout_height="match_parent" android:text="Focus" android:textSize="13sp" android:textColor="#FFF1DC" android:gravity="center" android:singleLine="true" android:ellipsize="end" android:fontFamily="sans-serif-medium" android:layout_weight="1"/>
+ <Chronometer android:id="@+id/counter" android:layout_width="0dp" android:layout_height="match_parent" android:text="" android:textSize="19sp" android:textColor="#FFF1DC" android:gravity="center" android:singleLine="true" android:ellipsize="end" android:fontFamily="sans-serif-medium" android:layout_weight="1" android:textStyle="bold" android:visibility="gone"/>
+<TextView android:id="@+id/still" android:layout_width="0dp" android:layout_height="match_parent" android:text="25:00" android:textSize="19sp" android:textColor="#FFF1DC" android:gravity="center" android:singleLine="true" android:ellipsize="end" android:fontFamily="sans-serif-medium" android:layout_weight="1" android:textStyle="bold" />
+ <TextView android:id="@+id/play" android:layout_width="76dp" android:layout_height="36dp" android:text="Start" android:textSize="14sp" android:textColor="#103932" android:gravity="center" android:singleLine="true" android:ellipsize="end" android:fontFamily="sans-serif-medium" android:background="@drawable/glass_light" />
+</LinearLayout>

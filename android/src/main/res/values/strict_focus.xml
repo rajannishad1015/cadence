@@ -1,0 +1,3 @@
+<resources>
+ <string name="guard_description">During running focus sessions, Cadence checks when an app you select opens and returns you to Home. It does not read screen contents or store an app usage log. Pause focus or turn off Strict Focus in Cadence to stop.</string>
+</resources>

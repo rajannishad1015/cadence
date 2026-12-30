@@ -1,0 +1,23 @@
+name: cadence_lake
+description: Cadence offline focus timer
+publish_to: none
+version: 13.0.0+13
+environment:
+  sdk: ^3.11.0
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.20.2
+flutter:
+  uses-material-design: true
+  shaders:
+    - shaders/lake.frag
+  assets:
+    - assets/
+  fonts:
+    - family: Lake
+      fonts:
+        - asset: assets/dm-sans.ttf
+    - family: LakeSerif
+      fonts:
+        - asset: assets/source-serif-4.ttf
